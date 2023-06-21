@@ -17,7 +17,7 @@ For the modeling of the DIC-RM the software "3LGM²-Tool" is used:
 Further information on the methodology can be found at [https://www.3lgm2.de/](https://www.3lgm2.de/en/).
 
 ## Overview
-* Linking Terminology Services with MDR through SVS and DEX
-* Prefilled Forms thorugh CRD
+* [Linking Terminology Services with MDR through SVS and DEX](/IMISE/IHE-QRPH/wiki/Linking-Terminology-Services-with-MDR-through-SVS-and-DEX)
+* [Prefilled Forms thorugh CRD](/IMISE/IHE-QRPH/wiki/Prefilled-Forms-thorugh-CRD)
 * Prefilled Forms thorugh mRFD (draft)
 * Prefilled Forms thorugh SDC, mRFD, CRD (draft)
